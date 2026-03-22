@@ -1,0 +1,5 @@
+{
+  "name": "SmartSkinAI",
+  "description": "AI-powered skin condition detection and personalized recommendations.",
+  "requestFramePermissions": ["geolocation", "camera"]
+}
